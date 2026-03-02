@@ -1,0 +1,19 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore logs
+*.log
+
+# Ignore WAMP config
+wampmanager.conf
+
+# Ignore sensitive files
+db_connect.php
+.env
+
+# Ignore vendor if added later
+/vendor/
+
+# Ignore uploads if any
+/uploads/
